@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Topic 9 - Proofing</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+<style>
+.error {
+    text-decoration: underline red;
+}
+
+.grammar {
+    text-decoration: underline blue;
+}
+
+.correct {
+    color: #00ffcc;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="glass">
+<h1>📝 Topic 9: Proofing (Accuracy & Efficiency)</h1>
+<nav>
+<a class="nav-btn" href="topic8.html">⬅</a>
+<a class="nav-btn" href="index.html">🏠</a>
+<a class="nav-btn" href="topic10.html">➡</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="glass card">
+<h2>📌 What is Proofing?</h2>
+
+<p>
+Proofing is the process of checking and correcting errors in a document.
+</p>
+
+<ul>
+<li>Spelling errors</li>
+<li>Grammar mistakes</li>
+<li>Repeated words</li>
+</ul>
+
+<p>
+👉 In exams, accuracy matters more than speed.
+</p>
+
+</div>
+
+<!-- VISUAL ERRORS -->
+<div class="glass card">
+<h2>🧠 Error Indicators</h2>
+
+<p>
+<span class="error">speling</span> → spelling mistake  
+</p>
+
+<p>
+<span class="grammar">He go to school</span> → grammar mistake  
+</p>
+
+<p>
+👉 Word highlights errors automatically.
+</p>
+
+</div>
+
+<!-- SPELL CHECK -->
+<div class="glass card">
+<h2>🖥️ Spell Check (Process)</h2>
+
+<svg width="850" height="300">
+
+<rect x="0" y="0" width="850" height="90" fill="#eee"/>
+
+<rect x="100" y="25" width="120" height="40" fill="white" stroke="black"/>
+<text x="115" y="50" fill="black">Review</text>
+
+<rect x="250" y="25" width="140" height="40" fill="white" stroke="black"/>
+<text x="265" y="50" fill="black">Spelling</text>
+
+<line x1="320" y1="90" x2="320" y2="150" stroke="red" stroke-width="2"/>
+<text x="260" y="170" fill="white">Click Spelling</text>
+
+</svg>
+
+<p>
+👉 Review → Spelling → Correct errors
+</p>
+
+</div>
+
+<!-- AUTOCORRECT -->
+<div class="glass card">
+<h2>⚠️ AutoCorrect</h2>
+
+<p>
+Some words are corrected automatically.
+</p>
+
+<p>
+Example:
+</p>
+<p class="correct">teh → the</p>
+
+<p>
+👉 Always review corrections—AutoCorrect is not perfect.
+</p>
+
+</div>
+
+<!-- FIND REPLACE -->
+<div class="glass card">
+<h2>🔍 Find & Replace (Advanced)</h2>
+
+<p>
+Used to correct repeated errors efficiently.
+</p>
+
+<svg width="700" height="250">
+
+<text x="50" y="60" fill="white">Find: ICT</text>
+<text x="50" y="90" fill="white">Replace: CS</text>
+
+<rect x="50" y="120" width="600" height="50" fill="white"/>
+<text x="60" y="150" fill="black">ICT is useful. ICT is important.</text>
+
+</svg>
+
+<p>
+👉 Changes all occurrences instantly.
+</p>
+
+</div>
+
+<!-- ANIMATION -->
+<div class="glass card">
+<h2>🎬 Proofing Steps</h2>
+
+<p id="proofStep">Step 1: Identify errors</p>
+<button onclick="nextProof()">Next</button>
+
+<script>
+let pStep = 1;
+function nextProof(){
+    pStep++;
+    const text = document.getElementById("proofStep");
+
+    if(pStep === 2) text.innerText = "Step 2: Use spell check";
+    else if(pStep === 3) text.innerText = "Step 3: Correct manually if needed";
+    else if(pStep === 4) text.innerText = "Step 4: Use Find & Replace";
+    else if(pStep === 5) text.innerText = "Step 5: Final check ✔";
+}
+</script>
+
+</div>
+
+<!-- INTERACTIVE CORRECTION -->
+<div class="glass card">
+<h2>🧪 Fix the Errors</h2>
+
+<p id="sentence">
+He go to teh school everyday.
+</p>
+
+<button onclick="fixText()">Fix</button>
+
+<script>
+function fixText(){
+    document.getElementById("sentence").innerHTML =
+    "He <span class='correct'>goes</span> to the school <span class='correct'>every day</span>.";
+}
+</script>
+
+</div>
+
+<!-- INTERACTIVE -->
+<div class="glass card">
+<h2>🧪 Quick Check</h2>
+
+<p>What does red underline indicate?</p>
+
+<select id="q9">
+<option value="">Choose</option>
+<option value="spelling">Spelling error</option>
+<option value="grammar">Grammar error</option>
+</select>
+
+<button onclick="checkAnswer('q9','spelling')">Check</button>
+
+</div>
+
+<!-- EXAM BANK -->
+<div class="glass card">
+<h2>🎓 Exam Practice (Full Bank)</h2>
+
+<h3>MCQs</h3>
+
+<p>1. Spell check is used for:</p>
+<select id="mcq1">
+<option value="">Choose</option>
+<option value="errors">Finding errors</option>
+<option value="format">Formatting</option>
+</select>
+<button onclick="checkAnswer('mcq1','errors')">Check</button>
+
+<p>2. Find & Replace is used for:</p>
+<select id="mcq2">
+<option value="">Choose</option>
+<option value="multiple">Multiple corrections</option>
+<option value="single">Single correction</option>
+</select>
+<button onclick="checkAnswer('mcq2','multiple')">Check</button>
+
+<hr>
+
+<h3>Tasks</h3>
+<ul>
+<li>Correct spelling errors</li>
+<li>Fix grammar mistakes</li>
+<li>Use Find & Replace</li>
+<li>Review document</li>
+</ul>
+
+<hr>
+
+<h3>Scenario</h3>
+<p>Same error repeated → Use Find & Replace</p>
+
+<hr>
+
+<h3>Error Detection</h3>
+<ul>
+<li>Ignoring grammar errors</li>
+<li>Blindly accepting AutoCorrect</li>
+<li>Missing repeated errors</li>
+</ul>
+
+<hr>
+
+<h3>Full Exam Task</h3>
+
+<ul>
+<li>Correct all errors</li>
+<li>Use Find & Replace</li>
+<li>Ensure final accuracy</li>
+</ul>
+
+<p><b>Marks: 8–10</b></p>
+
+</div>
+
+<!-- NAV -->
+<div class="nav-bottom">
+<a class="nav-btn" href="topic8.html">⬅ Previous</a>
+<a class="nav-btn" href="topic10.html">Next ➡</a>
+</div>
+
+</div>
+
+</body>
+</html>

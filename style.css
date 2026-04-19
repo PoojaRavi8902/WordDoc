@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #ff4da6, #1e3c72);
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* GLASS EFFECT */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    padding: 8px 12px;
+    margin: 4px;
+    text-decoration: none;
+    color: white;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* GLASS BUTTON */
+.nav-btn, button {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    padding: 10px 15px;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-btn:hover, button:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+/* CONTENT */
+.container {
+    padding: 20px;
+}
+
+.card {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* BOTTOM NAV */
+.nav-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}

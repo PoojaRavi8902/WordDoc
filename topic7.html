@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Topic 7 - Styles & Consistency</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+<style>
+.draggable {
+    padding: 10px;
+    background: white;
+    color: black;
+    margin: 5px;
+    cursor: grab;
+}
+
+.dropzone {
+    border: 2px dashed white;
+    padding: 20px;
+    min-height: 60px;
+}
+
+.highlight {
+    background: #ff4da6 !important;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="glass">
+<h1>🎨 Topic 7: Styles & Consistency (Interactive)</h1>
+<nav>
+<a class="nav-btn" href="topic6.html">⬅</a>
+<a class="nav-btn" href="index.html">🏠</a>
+<a class="nav-btn" href="topic8.html">➡</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="glass card">
+<h2>📌 What are Styles?</h2>
+
+<p>
+Styles are predefined formatting settings applied to text to maintain consistency.
+</p>
+
+<p>
+👉 Instead of formatting manually, styles allow:
+</p>
+
+<ul>
+<li>Consistency across document</li>
+<li>Faster formatting</li>
+<li>Professional appearance</li>
+</ul>
+
+</div>
+
+<!-- WHY IMPORTANT -->
+<div class="glass card">
+<h2>🧠 Why Styles Matter</h2>
+
+<p>
+Without styles:
+</p>
+<ul>
+<li>Different font sizes used randomly</li>
+<li>Headings look inconsistent</li>
+</ul>
+
+<p>
+With styles:
+</p>
+<ul>
+<li>All headings match</li>
+<li>Document looks structured</li>
+</ul>
+
+</div>
+
+<!-- UI -->
+<div class="glass card">
+<h2>🖥️ Applying Styles (Real UI)</h2>
+
+<svg width="850" height="300">
+
+<rect x="0" y="0" width="850" height="90" fill="#eee"/>
+
+<rect x="100" y="25" width="100" height="40" fill="white" stroke="black"/>
+<text x="115" y="50" fill="black">Home</text>
+
+<rect x="250" y="25" width="150" height="40" fill="white" stroke="black"/>
+<text x="260" y="50" fill="black">Styles</text>
+
+<rect x="250" y="70" width="200" height="120" fill="white" stroke="black"/>
+<text x="260" y="100" fill="black">Heading 1</text>
+<text x="260" y="130" fill="black">Heading 2</text>
+<text x="260" y="160" fill="black">Normal</text>
+
+<line x1="300" y1="190" x2="300" y2="260" stroke="red" stroke-width="2"/>
+<text x="230" y="280" fill="white">Select Style</text>
+
+</svg>
+
+<p>
+👉 Select text → Click style → Applied instantly
+</p>
+
+</div>
+
+<!-- ANIMATION -->
+<div class="glass card">
+<h2>🎬 Step-by-Step Style Application</h2>
+
+<p id="stepText">Step 1: Select text</p>
+<button onclick="nextStep()">Next Step</button>
+
+<script>
+let step = 1;
+function nextStep(){
+    step++;
+    const text = document.getElementById("stepText");
+
+    if(step === 2) text.innerText = "Step 2: Go to Home tab";
+    else if(step === 3) text.innerText = "Step 3: Choose Heading style";
+    else if(step === 4) text.innerText = "Step 4: Style applied ✔";
+}
+</script>
+
+</div>
+
+<!-- DRAG INTERACTION -->
+<div class="glass card">
+<h2>🧪 Drag & Apply Styles</h2>
+
+<p>Drag correct style to heading:</p>
+
+<div id="heading" class="dropzone" ondrop="drop(event)" ondragover="allowDrop(event)">
+Heading Text
+</div>
+
+<div draggable="true" ondragstart="drag(event)" id="correct" class="draggable">
+Heading Style
+</div>
+
+<div draggable="true" ondragstart="drag(event)" id="wrong" class="draggable">
+Normal Style
+</div>
+
+<script>
+function allowDrop(ev){ ev.preventDefault(); }
+
+function drag(ev){ ev.dataTransfer.setData("text", ev.target.id); }
+
+function drop(ev){
+    ev.preventDefault();
+    let data = ev.dataTransfer.getData("text");
+
+    if(data === "correct"){
+        document.getElementById("heading").classList.add("highlight");
+        alert("✅ Correct Style Applied!");
+    } else {
+        alert("❌ Wrong Style");
+    }
+}
+</script>
+
+</div>
+
+<!-- CONSISTENCY -->
+<div class="glass card">
+<h2>📏 Consistency in Documents</h2>
+
+<ul>
+<li>Same heading style everywhere</li>
+<li>Same font size for body text</li>
+<li>Uniform spacing</li>
+</ul>
+
+<p>
+👉 Consistency = professionalism
+</p>
+
+</div>
+
+<!-- INTERACTIVE -->
+<div class="glass card">
+<h2>🧪 Quick Check</h2>
+
+<p>Why use styles?</p>
+
+<select id="q7">
+<option value="">Choose</option>
+<option value="consistent">Maintain consistency</option>
+<option value="color">Change color</option>
+</select>
+
+<button onclick="checkAnswer('q7','consistent')">Check</button>
+
+</div>
+
+<!-- EXAM BANK -->
+<div class="glass card">
+<h2>🎓 Exam Practice</h2>
+
+<h3>MCQs</h3>
+
+<p>1. Styles are used for:</p>
+<select id="mcq1">
+<option value="">Choose</option>
+<option value="format">Consistent formatting</option>
+<option value="edit">Editing text</option>
+</select>
+<button onclick="checkAnswer('mcq1','format')">Check</button>
+
+<hr>
+
+<h3>Tasks</h3>
+<ul>
+<li>Apply heading styles</li>
+<li>Format document consistently</li>
+<li>Use styles instead of manual formatting</li>
+</ul>
+
+<hr>
+
+<h3>Scenario</h3>
+<p>Document looks inconsistent → Apply styles</p>
+
+<hr>
+
+<h3>Error Detection</h3>
+<ul>
+<li>Manual formatting used</li>
+<li>Different heading sizes</li>
+<li>No style usage</li>
+</ul>
+
+<hr>
+
+<h3>Full Task</h3>
+
+<ul>
+<li>Apply Heading 1</li>
+<li>Apply Heading 2</li>
+<li>Ensure consistency</li>
+</ul>
+
+<p><b>Marks: 6–8</b></p>
+
+</div>
+
+<!-- NAV -->
+<div class="nav-bottom">
+<a class="nav-btn" href="topic6.html">⬅ Previous</a>
+<a class="nav-btn" href="topic8.html">Next ➡</a>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Topic 6 - Images & Objects</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<header class="glass">
+<h1>🖼️ Topic 6: Images & Objects (Full Training)</h1>
+<nav>
+<a class="nav-btn" href="topic5.html">⬅</a>
+<a class="nav-btn" href="index.html">🏠</a>
+<a class="nav-btn" href="topic7.html">➡</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="glass card">
+<h2>📌 What are Images & Objects?</h2>
+
+<p>
+Images and objects are visual elements inserted into a document to improve communication.
+</p>
+
+<ul>
+<li>Images → photos, diagrams</li>
+<li>Objects → shapes, text boxes</li>
+</ul>
+
+<p>
+👉 In exams, correct positioning and formatting is more important than just inserting.
+</p>
+
+</div>
+
+<!-- INSERT IMAGE -->
+<div class="glass card">
+<h2>🖥️ Inserting an Image (Correct Procedure)</h2>
+
+<svg width="850" height="300">
+
+<!-- ribbon -->
+<rect x="0" y="0" width="850" height="90" fill="#eee"/>
+
+<!-- insert -->
+<rect x="100" y="25" width="100" height="40" fill="white" stroke="black"/>
+<text x="115" y="50" fill="black">Insert</text>
+
+<!-- picture -->
+<rect x="250" y="25" width="120" height="40" fill="white" stroke="black"/>
+<text x="265" y="50" fill="black">Pictures</text>
+
+<!-- arrow -->
+<line x1="300" y1="90" x2="300" y2="160" stroke="red" stroke-width="2"/>
+<text x="230" y="180" fill="white">Click Pictures</text>
+
+</svg>
+
+<p>
+👉 Insert → Pictures → Select file
+</p>
+
+</div>
+
+<!-- RESIZE -->
+<div class="glass card">
+<h2>📏 Resizing Images (Critical Skill)</h2>
+
+<svg width="700" height="250">
+
+<!-- image -->
+<rect x="200" y="50" width="200" height="120" fill="white" stroke="black"/>
+
+<!-- corner handles -->
+<circle cx="200" cy="50" r="5" fill="red"/>
+<circle cx="400" cy="50" r="5" fill="red"/>
+<circle cx="200" cy="170" r="5" fill="red"/>
+<circle cx="400" cy="170" r="5" fill="red"/>
+
+<text x="220" y="210" fill="white">Drag corner to resize proportionally</text>
+
+</svg>
+
+<p>
+👉 Always drag from the corner to maintain proportions.
+</p>
+
+</div>
+
+<!-- WRONG RESIZE -->
+<div class="glass card">
+<h2>⚠️ Common Mistake: Distortion</h2>
+
+<svg width="700" height="250">
+
+<!-- correct -->
+<rect x="150" y="50" width="120" height="80" fill="white" stroke="black"/>
+<text x="150" y="150" fill="white">Correct</text>
+
+<!-- distorted -->
+<rect x="350" y="50" width="200" height="50" fill="white" stroke="black"/>
+<text x="350" y="150" fill="white">Distorted</text>
+
+</svg>
+
+<p>
+👉 Stretching from sides causes distortion.
+</p>
+
+</div>
+
+<!-- TEXT WRAP -->
+<div class="glass card">
+<h2>📖 Text Wrapping (VERY IMPORTANT)</h2>
+
+<p>
+Text wrapping controls how text flows around an image.
+</p>
+
+<svg width="800" height="250">
+
+<!-- text -->
+<text x="50" y="60" fill="white">Text text text text text text text</text>
+<text x="50" y="90" fill="white">Text text text text text text text</text>
+
+<!-- image -->
+<rect x="300" y="50" width="120" height="80" fill="white"/>
+
+<!-- wrapped text -->
+<text x="50" y="150" fill="white">Text wraps around the image properly</text>
+
+</svg>
+
+<ul>
+<li>In line → behaves like text</li>
+<li>Square → wraps around</li>
+<li>Tight → closer wrapping</li>
+</ul>
+
+</div>
+
+<!-- UI WRAP -->
+<div class="glass card">
+<h2>🖥️ Applying Text Wrap</h2>
+
+<svg width="850" height="300">
+
+<rect x="0" y="0" width="850" height="90" fill="#eee"/>
+
+<rect x="200" y="25" width="140" height="40" fill="white" stroke="black"/>
+<text x="215" y="50" fill="black">Wrap Text</text>
+
+<rect x="200" y="70" width="180" height="120" fill="white" stroke="black"/>
+<text x="210" y="100" fill="black">In Line</text>
+<text x="210" y="130" fill="black">Square</text>
+<text x="210" y="160" fill="black">Tight</text>
+
+<line x1="290" y1="190" x2="290" y2="260" stroke="red" stroke-width="2"/>
+<text x="220" y="280" fill="white">Choose wrap style</text>
+
+</svg>
+
+</div>
+
+<!-- OBJECTS -->
+<div class="glass card">
+<h2>📐 Objects (Shapes & Text Boxes)</h2>
+
+<svg width="600" height="200">
+
+<rect x="100" y="50" width="150" height="80" fill="#ff4da6"/>
+<text x="120" y="100" fill="white">Shape</text>
+
+<rect x="300" y="50" width="150" height="80" fill="white" stroke="black"/>
+<text x="320" y="100" fill="black">Text Box</text>
+
+</svg>
+
+<p>
+👉 Used for highlighting or adding extra content.
+</p>
+
+</div>
+
+<!-- INTERACTIVE -->
+<div class="glass card">
+<h2>🧪 Quick Check</h2>
+
+<p>Which resizing method maintains proportions?</p>
+
+<select id="q6">
+<option value="">Choose</option>
+<option value="corner">Corner drag</option>
+<option value="side">Side drag</option>
+</select>
+
+<button onclick="checkAnswer('q6','corner')">Check</button>
+
+</div>
+
+<!-- EXAM BANK -->
+<div class="glass card">
+<h2>🎓 Exam Practice (Full Bank)</h2>
+
+<h3>MCQs</h3>
+
+<p>1. Text wrap controls:</p>
+<select id="mcq1">
+<option value="">Choose</option>
+<option value="flow">Text flow</option>
+<option value="size">Image size</option>
+</select>
+<button onclick="checkAnswer('mcq1','flow')">Check</button>
+
+<p>2. Correct resizing method:</p>
+<select id="mcq2">
+<option value="">Choose</option>
+<option value="corner">Corner</option>
+<option value="side">Side</option>
+</select>
+<button onclick="checkAnswer('mcq2','corner')">Check</button>
+
+<hr>
+
+<h3>Tasks</h3>
+<ul>
+<li>Insert image</li>
+<li>Resize correctly</li>
+<li>Apply wrap text</li>
+<li>Position image</li>
+</ul>
+
+<hr>
+
+<h3>Scenario</h3>
+<p>Text overlaps image → Apply wrap text</p>
+
+<hr>
+
+<h3>Error Detection</h3>
+<ul>
+<li>Distorted image</li>
+<li>No wrapping applied</li>
+<li>Wrong positioning</li>
+</ul>
+
+<hr>
+
+<h3>Full Exam Task</h3>
+
+<ul>
+<li>Insert image</li>
+<li>Resize proportionally</li>
+<li>Apply wrap text</li>
+<li>Align image</li>
+</ul>
+
+<p><b>Marks: 8–10</b></p>
+
+</div>
+
+<!-- NAV -->
+<div class="nav-bottom">
+<a class="nav-btn" href="topic5.html">⬅ Previous</a>
+<a class="nav-btn" href="topic7.html">Next ➡</a>
+</div>
+
+</div>
+
+</body>
+</html>

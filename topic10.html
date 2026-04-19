@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Topic 10 - Printing & Output</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+<style>
+.preview {
+    background: white;
+    color: black;
+    padding: 10px;
+    margin-top: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="glass">
+<h1>🖨️ Topic 10: Printing & Output (Final Stage)</h1>
+<nav>
+<a class="nav-btn" href="topic9.html">⬅</a>
+<a class="nav-btn" href="index.html">🏠</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="glass card">
+<h2>📌 What is Output?</h2>
+
+<p>
+Output is the final stage where the document is produced:
+</p>
+
+<ul>
+<li>Printed on paper</li>
+<li>Saved as PDF</li>
+</ul>
+
+<p>
+👉 This is the final step before submission in exams.
+</p>
+
+</div>
+
+<!-- PRINT PREVIEW -->
+<div class="glass card">
+<h2>🖥️ Print Preview (Very Important)</h2>
+
+<p>
+Always check preview before printing.
+</p>
+
+<svg width="800" height="300">
+
+<!-- preview window -->
+<rect x="200" y="40" width="300" height="200" fill="white" stroke="black"/>
+<text x="250" y="70" fill="black">Document Preview</text>
+
+<!-- margins -->
+<rect x="240" y="80" width="220" height="140" fill="#ff4da6" opacity="0.2"/>
+
+</svg>
+
+<p>
+👉 Check:
+</p>
+<ul>
+<li>Margins</li>
+<li>Alignment</li>
+<li>Page breaks</li>
+</ul>
+
+</div>
+
+<!-- SETTINGS -->
+<div class="glass card">
+<h2>⚙️ Print Settings</h2>
+
+<ul>
+<li>Number of copies</li>
+<li>Page range</li>
+<li>Orientation</li>
+<li>Paper size</li>
+</ul>
+
+<p>
+👉 Incorrect settings = incorrect output.
+</p>
+
+</div>
+
+<!-- UI PRINT -->
+<div class="glass card">
+<h2>🖥️ Print Menu (Accurate Flow)</h2>
+
+<svg width="900" height="300">
+
+<rect x="0" y="0" width="900" height="90" fill="#eee"/>
+
+<rect x="100" y="25" width="100" height="40" fill="white" stroke="black"/>
+<text x="115" y="50" fill="black">File</text>
+
+<rect x="250" y="25" width="100" height="40" fill="white" stroke="black"/>
+<text x="265" y="50" fill="black">Print</text>
+
+<line x1="300" y1="90" x2="300" y2="150" stroke="red" stroke-width="2"/>
+<text x="240" y="170" fill="white">Open Print Menu</text>
+
+</svg>
+
+</div>
+
+<!-- PDF -->
+<div class="glass card">
+<h2>📁 Print vs PDF</h2>
+
+<ul>
+<li>Print → physical copy</li>
+<li>PDF → digital output</li>
+</ul>
+
+<p>
+👉 In exams, PDF is often required.
+</p>
+
+</div>
+
+<!-- MISTAKES -->
+<div class="glass card">
+<h2>⚠️ Common Mistakes</h2>
+
+<ul>
+<li>Not checking preview</li>
+<li>Wrong orientation</li>
+<li>Margins incorrect</li>
+<li>Printing wrong pages</li>
+</ul>
+
+<p>
+👉 Final stage mistakes cost easy marks.
+</p>
+
+</div>
+
+<!-- ANIMATION -->
+<div class="glass card">
+<h2>🎬 Output Steps</h2>
+
+<p id="printStep">Step 1: Check document</p>
+<button onclick="nextPrint()">Next</button>
+
+<script>
+let prStep = 1;
+function nextPrint(){
+    prStep++;
+    const text = document.getElementById("printStep");
+
+    if(prStep === 2) text.innerText = "Step 2: Open print menu";
+    else if(prStep === 3) text.innerText = "Step 3: Check settings";
+    else if(prStep === 4) text.innerText = "Step 4: Preview document";
+    else if(prStep === 5) text.innerText = "Step 5: Print / Export ✔";
+}
+</script>
+
+</div>
+
+<!-- INTERACTIVE -->
+<div class="glass card">
+<h2>🧪 Choose Correct Output</h2>
+
+<p>Submit document online → choose?</p>
+
+<select id="q10">
+<option value="">Choose</option>
+<option value="print">Print</option>
+<option value="pdf">PDF</option>
+</select>
+
+<button onclick="checkAnswer('q10','pdf')">Check</button>
+
+</div>
+
+<!-- LIVE PREVIEW DEMO -->
+<div class="glass card">
+<h2>🧪 Preview Simulation</h2>
+
+<button onclick="showPreview()">Show Preview</button>
+
+<div id="previewBox" class="preview" style="display:none;">
+This is how your document will appear when printed.
+</div>
+
+<script>
+function showPreview(){
+    document.getElementById("previewBox").style.display = "block";
+}
+</script>
+
+</div>
+
+<!-- EXAM BANK -->
+<div class="glass card">
+<h2>🎓 Exam Practice (Final)</h2>
+
+<h3>MCQs</h3>
+
+<p>1. Print preview is used to:</p>
+<select id="mcq1">
+<option value="">Choose</option>
+<option value="check">Check layout</option>
+<option value="edit">Edit text</option>
+</select>
+<button onclick="checkAnswer('mcq1','check')">Check</button>
+
+<p>2. PDF is used for:</p>
+<select id="mcq2">
+<option value="">Choose</option>
+<option value="digital">Digital output</option>
+<option value="editing">Editing</option>
+</select>
+<button onclick="checkAnswer('mcq2','digital')">Check</button>
+
+<hr>
+
+<h3>Tasks</h3>
+<ul>
+<li>Check preview</li>
+<li>Adjust settings</li>
+<li>Print document</li>
+<li>Export as PDF</li>
+</ul>
+
+<hr>
+
+<h3>Scenario</h3>
+<p>Wrong layout in output → Check preview</p>
+
+<hr>
+
+<h3>Error Detection</h3>
+<ul>
+<li>Skipping preview</li>
+<li>Wrong page range</li>
+<li>Incorrect margins</li>
+</ul>
+
+<hr>
+
+<h3>Full Exam Task</h3>
+
+<ul>
+<li>Check document</li>
+<li>Set correct options</li>
+<li>Export as PDF</li>
+</ul>
+
+<p><b>Marks: 8–10</b></p>
+
+</div>
+
+<!-- NAV -->
+<div class="nav-bottom">
+<a class="nav-btn" href="topic9.html">⬅ Previous</a>
+</div>
+
+</div>
+
+</body>
+</html>

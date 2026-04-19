@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Topic 4 - Page Layout</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<header class="glass">
+<h1>📐 Topic 4: Page Layout (Advanced Understanding)</h1>
+<nav>
+<a class="nav-btn" href="topic3.html">⬅</a>
+<a class="nav-btn" href="index.html">🏠</a>
+<a class="nav-btn" href="topic5.html">➡</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="glass card">
+<h2>📌 What is Page Layout?</h2>
+
+<p>
+Page layout controls how content is arranged on a page. It includes:
+</p>
+
+<ul>
+<li>Margins</li>
+<li>Orientation</li>
+<li>Columns</li>
+<li>Page breaks</li>
+<li>Section breaks</li>
+</ul>
+
+<p>
+👉 Unlike formatting, layout affects the <b>structure of the entire page</b>.
+</p>
+
+</div>
+
+<!-- CONCEPT -->
+<div class="glass card">
+<h2>🧠 Key Idea: Layout vs Formatting</h2>
+
+<ul>
+<li>Formatting → changes text appearance</li>
+<li>Layout → changes page structure</li>
+</ul>
+
+<p>
+👉 Students often confuse these. Exams do not.
+</p>
+
+</div>
+
+<!-- COLUMNS -->
+<div class="glass card">
+<h2>📖 Columns (Newspaper Style Layout)</h2>
+
+<svg width="800" height="260">
+
+<!-- page -->
+<rect x="100" y="40" width="600" height="180" fill="white"/>
+
+<!-- columns -->
+<rect x="120" y="60" width="150" height="140" fill="#ff4da6"/>
+<rect x="300" y="60" width="150" height="140" fill="#ff4da6"/>
+<rect x="480" y="60" width="150" height="140" fill="#ff4da6"/>
+
+</svg>
+
+<p>
+Columns divide text into vertical sections, like newspapers.
+</p>
+
+<p>
+👉 Used when content needs to be compact and readable.
+</p>
+
+</div>
+
+<!-- UI COLUMNS -->
+<div class="glass card">
+<h2>🖥️ Setting Columns (Accurate Ribbon Simulation)</h2>
+
+<svg width="800" height="300">
+
+<!-- page -->
+<rect x="50" y="20" width="700" height="260" fill="white"/>
+
+<!-- column 1 text lines -->
+<line x1="80" y1="50" x2="220" y2="50" stroke="black"/>
+<line x1="80" y1="70" x2="220" y2="70" stroke="black"/>
+<line x1="80" y1="90" x2="220" y2="90" stroke="black"/>
+
+<!-- column 2 -->
+<line x1="280" y1="50" x2="420" y2="50" stroke="black"/>
+<line x1="280" y1="70" x2="420" y2="70" stroke="black"/>
+<line x1="280" y1="90" x2="420" y2="90" stroke="black"/>
+
+<!-- column 3 -->
+<line x1="480" y1="50" x2="620" y2="50" stroke="black"/>
+<line x1="480" y1="70" x2="620" y2="70" stroke="black"/>
+<line x1="480" y1="90" x2="620" y2="90" stroke="black"/>
+
+<!-- flow arrows -->
+<path d="M220 100 Q250 120 280 100" stroke="red" fill="transparent"/>
+<path d="M420 100 Q450 120 480 100" stroke="red" fill="transparent"/>
+
+<!-- labels -->
+<text x="300" y="260" fill="black">Text flows from column to column</text>
+
+</svg>
+
+</div>
+
+<!-- BREAKS -->
+<div class="glass card">
+<h2>📄 Page Break vs Section Break</h2>
+
+<p>
+This is one of the most important exam topics.
+</p>
+
+<ul>
+<li><b>Page Break</b> → moves content to next page</li>
+<li><b>Section Break</b> → allows different formatting in sections</li>
+</ul>
+
+<svg width="800" height="260">
+
+<!-- page 1 -->
+<rect x="100" y="40" width="200" height="150" fill="white"/>
+<text x="150" y="210" fill="white">Page 1</text>
+
+<!-- page 2 -->
+<rect x="350" y="40" width="200" height="150" fill="white"/>
+<text x="400" y="210" fill="white">Page 2</text>
+
+</svg>
+
+<p>
+👉 Use section break when layout must change mid-document.
+</p>
+
+</div>
+
+<!-- UI BREAKS -->
+<div class="glass card">
+<h2>🖥️ Inserting Breaks (Correct UI)</h2>
+
+<svg width="900" height="320">
+
+<rect x="0" y="0" width="900" height="100" fill="#f3f3f3"/>
+
+<!-- breaks -->
+<rect x="200" y="30" width="120" height="40" fill="#fff" stroke="#ccc"/>
+<text x="215" y="55" fill="black">Breaks</text>
+
+<!-- dropdown -->
+<rect x="200" y="80" width="200" height="150" fill="#fff" stroke="#ccc"/>
+<text x="210" y="110" fill="black">Page Break</text>
+<text x="210" y="140" fill="black">Next Page</text>
+
+<!-- arrow -->
+<line x1="300" y1="230" x2="300" y2="290" stroke="red" stroke-width="2"/>
+<text x="240" y="310" fill="white">Choose Break Type</text>
+
+</svg>
+
+</div>
+
+<!-- INTERACTIVE -->
+<div class="glass card">
+<h2>🧪 Quick Check</h2>
+
+<p>Which break allows different layout in same document?</p>
+
+<select id="q4">
+<option value="">Choose</option>
+<option value="page">Page Break</option>
+<option value="section">Section Break</option>
+</select>
+
+<button onclick="checkAnswer('q4','section')">Check</button>
+
+</div>
+
+<!-- REAL WORLD -->
+<div class="glass card">
+<h2>🌍 Real Use</h2>
+
+<ul>
+<li>Newspapers → columns</li>
+<li>Reports → section breaks</li>
+<li>Books → page breaks</li>
+</ul>
+
+</div>
+
+<!-- LARGE EXAM BANK -->
+<div class="glass card">
+<h2>🎓 Exam Practice (Extended)</h2>
+
+<h3>MCQs</h3>
+
+<p>1. Columns are used to:</p>
+<select id="mcq1">
+<option value="">Choose</option>
+<option value="divide">Divide text vertically</option>
+<option value="align">Align text</option>
+</select>
+<button onclick="checkAnswer('mcq1','divide')">Check</button>
+
+<p>2. Section break is used for:</p>
+<select id="mcq2">
+<option value="">Choose</option>
+<option value="format">Different layouts</option>
+<option value="move">Move page</option>
+</select>
+<button onclick="checkAnswer('mcq2','format')">Check</button>
+
+<hr>
+
+<h3>Tasks</h3>
+<ul>
+<li>Apply 2 columns</li>
+<li>Insert page break</li>
+<li>Insert section break</li>
+</ul>
+
+<hr>
+
+<h3>Scenario</h3>
+<p>A report needs first page portrait, second page landscape.</p>
+<p>👉 Use section break</p>
+
+<hr>
+
+<h3>Error Detection</h3>
+<ul>
+<li>Using page break instead of section break</li>
+<li>Applying columns to whole document unintentionally</li>
+</ul>
+
+<hr>
+
+<h3>Full Exam Task</h3>
+
+<ul>
+<li>Apply 3 columns</li>
+<li>Insert section break</li>
+<li>Change orientation of second section</li>
+</ul>
+
+<p><b>Marks: 6–8</b></p>
+
+</div>
+
+<!-- NAV -->
+<div class="nav-bottom">
+<a class="nav-btn" href="topic3.html">⬅ Previous</a>
+<a class="nav-btn" href="topic5.html">Next ➡</a>
+</div>
+
+</div>
+
+</body>
+</html>

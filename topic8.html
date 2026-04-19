@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Topic 8 - Mail Merge</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+<style>
+.draggable {
+    padding: 8px;
+    background: white;
+    color: black;
+    margin: 5px;
+    cursor: grab;
+}
+
+.dropzone {
+    border: 2px dashed white;
+    padding: 15px;
+    min-height: 50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="glass">
+<h1>📬 Topic 8: Mail Merge (Interactive)</h1>
+<nav>
+<a class="nav-btn" href="topic7.html">⬅</a>
+<a class="nav-btn" href="index.html">🏠</a>
+<a class="nav-btn" href="topic9.html">➡</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- INTRO -->
+<div class="glass card">
+<h2>📌 What is Mail Merge?</h2>
+
+<p>
+Mail merge is used to create multiple documents from one template.
+</p>
+
+<ul>
+<li>Main document → fixed content</li>
+<li>Data source → variable data</li>
+</ul>
+
+<p>
+👉 Used for letters, certificates, emails.
+</p>
+
+</div>
+
+<!-- CONCEPT -->
+<div class="glass card">
+<h2>🧠 Core Idea</h2>
+
+<svg width="800" height="250">
+
+<!-- main -->
+<rect x="100" y="60" width="200" height="120" fill="white"/>
+<text x="130" y="120" fill="black">Main Document</text>
+
+<!-- data -->
+<rect x="400" y="60" width="200" height="120" fill="white"/>
+<text x="440" y="120" fill="black">Data Source</text>
+
+<!-- arrow -->
+<line x1="300" y1="120" x2="400" y2="120" stroke="red" stroke-width="2"/>
+
+<!-- output -->
+<rect x="650" y="60" width="120" height="120" fill="white"/>
+<text x="660" y="120" fill="black">Output</text>
+
+</svg>
+
+<p>
+👉 Combine both → multiple personalized documents
+</p>
+
+</div>
+
+<!-- UI -->
+<div class="glass card">
+<h2>🖥️ Mail Merge Steps (UI Flow)</h2>
+
+<svg width="900" height="300">
+
+<rect x="0" y="0" width="900" height="90" fill="#eee"/>
+
+<rect x="100" y="25" width="140" height="40" fill="white" stroke="black"/>
+<text x="115" y="50" fill="black">Mailings</text>
+
+<rect x="260" y="25" width="150" height="40" fill="white" stroke="black"/>
+<text x="275" y="50" fill="black">Start Mail Merge</text>
+
+<rect x="440" y="25" width="180" height="40" fill="white" stroke="black"/>
+<text x="455" y="50" fill="black">Select Recipients</text>
+
+<line x1="350" y1="90" x2="350" y2="150" stroke="red" stroke-width="2"/>
+<text x="300" y="170" fill="white">Follow steps</text>
+
+</svg>
+
+</div>
+
+<!-- ANIMATION -->
+<div class="glass card">
+<h2>🎬 Step-by-Step Process</h2>
+
+<p id="mergeStep">Step 1: Create main document</p>
+<button onclick="nextMerge()">Next</button>
+
+<script>
+let mStep = 1;
+function nextMerge(){
+    mStep++;
+    const text = document.getElementById("mergeStep");
+
+    if(mStep === 2) text.innerText = "Step 2: Create data source";
+    else if(mStep === 3) text.innerText = "Step 3: Insert merge fields";
+    else if(mStep === 4) text.innerText = "Step 4: Preview results";
+    else if(mStep === 5) text.innerText = "Step 5: Finish merge ✔";
+}
+</script>
+
+</div>
+
+<!-- DRAG -->
+<div class="glass card">
+<h2>🧪 Match Fields (Drag Activity)</h2>
+
+<p>Drag correct field into document:</p>
+
+<div id="letter" class="dropzone" ondrop="drop(event)" ondragover="allowDrop(event)">
+Dear [Name],
+</div>
+
+<div draggable="true" ondragstart="drag(event)" id="nameField" class="draggable">
+Name Field
+</div>
+
+<div draggable="true" ondragstart="drag(event)" id="wrongField" class="draggable">
+Date Field
+</div>
+
+<script>
+function allowDrop(ev){ ev.preventDefault(); }
+
+function drag(ev){ ev.dataTransfer.setData("text", ev.target.id); }
+
+function drop(ev){
+    ev.preventDefault();
+    let data = ev.dataTransfer.getData("text");
+
+    if(data === "nameField"){
+        alert("✅ Correct field inserted");
+    } else {
+        alert("❌ Incorrect field");
+    }
+}
+</script>
+
+</div>
+
+<!-- EXAMPLE -->
+<div class="glass card">
+<h2>📖 Example</h2>
+
+<p>Main:</p>
+<p>Dear &lt;&lt;Name&gt;&gt;, Welcome to school</p>
+
+<p>Data:</p>
+<ul>
+<li>Ali</li>
+<li>Sara</li>
+</ul>
+
+<p>Output:</p>
+<ul>
+<li>Dear Ali</li>
+<li>Dear Sara</li>
+</ul>
+
+</div>
+
+<!-- INTERACTIVE -->
+<div class="glass card">
+<h2>🧪 Quick Check</h2>
+
+<p>Mail merge combines:</p>
+
+<select id="q8">
+<option value="">Choose</option>
+<option value="main">Main + Data</option>
+<option value="text">Text + Image</option>
+</select>
+
+<button onclick="checkAnswer('q8','main')">Check</button>
+
+</div>
+
+<!-- EXAM BANK -->
+<div class="glass card">
+<h2>🎓 Exam Practice</h2>
+
+<h3>MCQs</h3>
+
+<p>1. Mail merge is used for:</p>
+<select id="mcq1">
+<option value="">Choose</option>
+<option value="multiple">Multiple documents</option>
+<option value="single">Single document</option>
+</select>
+<button onclick="checkAnswer('mcq1','multiple')">Check</button>
+
+<hr>
+
+<h3>Tasks</h3>
+<ul>
+<li>Create main document</li>
+<li>Create data source</li>
+<li>Insert fields</li>
+<li>Generate output</li>
+</ul>
+
+<hr>
+
+<h3>Scenario</h3>
+<p>Send letters to 100 students → Use mail merge</p>
+
+<hr>
+
+<h3>Error Detection</h3>
+<ul>
+<li>Wrong field inserted</li>
+<li>No data source</li>
+<li>Fields not updated</li>
+</ul>
+
+<hr>
+
+<h3>Full Task</h3>
+
+<ul>
+<li>Create letter</li>
+<li>Insert Name field</li>
+<li>Merge with data</li>
+</ul>
+
+<p><b>Marks: 8–10</b></p>
+
+</div>
+
+<!-- NAV -->
+<div class="nav-bottom">
+<a class="nav-btn" href="topic7.html">⬅ Previous</a>
+<a class="nav-btn" href="topic9.html">Next ➡</a>
+</div>
+
+</div>
+
+</body>
+</html>

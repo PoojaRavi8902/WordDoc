@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Topic 1 - Creating Documents</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<header class="glass">
+<h1>📄 Topic 1: Creating Documents (Full Depth)</h1>
+<nav>
+<a class="nav-btn" href="index.html">🏠</a>
+<a class="nav-btn" href="topic2.html">Next ➡</a>
+</nav>
+</header>
+
+<div class="container">
+
+<!-- DEEP INTRO -->
+<div class="glass card">
+<h2>📌 What does “Creating a Document” actually involve?</h2>
+
+<p>
+Most beginners think creating a document means typing text. That is incorrect.
+</p>
+
+<p>
+A document must be <b>structured before content is added</b>. In real-world work:
+</p>
+
+<ul>
+<li>Reports follow strict layouts</li>
+<li>Invoices require exact margins</li>
+<li>Forms must align perfectly for printing</li>
+</ul>
+
+<p>
+In IGCSE exams, marks are awarded for:
+</p>
+<ul>
+<li>Correct layout setup</li>
+<li>Accurate margins</li>
+<li>Following instructions exactly</li>
+</ul>
+
+<p>
+👉 <b>Key Idea:</b> Layout first, content later.
+</p>
+
+</div>
+
+<!-- REAL WORLD -->
+<div class="glass card">
+<h2>🌍 Real-World Application</h2>
+
+<p>
+Imagine printing a school report:
+</p>
+
+<ul>
+<li>If margins are wrong → text gets cut</li>
+<li>If orientation is wrong → table does not fit</li>
+<li>If format is wrong → file cannot be opened</li>
+</ul>
+
+<p>
+This is why document setup is critical in offices, schools, and businesses.
+</p>
+
+</div>
+
+<!-- ORIENTATION DEEP -->
+<div class="glass card">
+<h2>📖 Orientation (Deep Understanding)</h2>
+
+<p>
+Orientation controls how space is distributed:
+</p>
+
+<svg width="900" height="320">
+
+<!-- Ribbon -->
+<rect x="0" y="0" width="900" height="90" fill="#f3f3f3"/>
+
+<!-- Layout tab -->
+<rect x="80" y="25" width="100" height="40" fill="#fff" stroke="#ccc"/>
+<text x="95" y="50" fill="black">Layout</text>
+
+<!-- Orientation -->
+<rect x="220" y="25" width="120" height="40" fill="#fff" stroke="#ccc"/>
+<text x="235" y="50" fill="black">Orientation</text>
+
+<!-- Dropdown -->
+<rect x="220" y="70" width="140" height="100" fill="#fff" stroke="#ccc"/>
+<text x="240" y="100" fill="black">Portrait</text>
+<text x="240" y="130" fill="black">Landscape</text>
+
+<!-- Arrows -->
+<line x1="280" y1="170" x2="280" y2="240" stroke="red" stroke-width="2"/>
+<text x="220" y="260" fill="white">Select Landscape</text>
+
+<!-- Result -->
+<rect x="500" y="150" width="260" height="140" fill="white"/>
+<text x="560" y="300" fill="white">Landscape Page</text>
+
+</svg>
+
+<p>
+Think of it this way:
+</p>
+
+<ul>
+<li>Portrait = more vertical space</li>
+<li>Landscape = more horizontal space</li>
+</ul>
+
+<p>
+👉 Use landscape when content is wider than tall.
+</p>
+
+</div>
+
+<!-- INTERACTIVE 1 -->
+<div class="glass card">
+<h2>🧪 Quick Decision Check</h2>
+
+<p>You need to insert a large table. Which orientation?</p>
+
+<select id="q1">
+<option value="">Choose</option>
+<option value="portrait">Portrait</option>
+<option value="landscape">Landscape</option>
+</select>
+
+<button onclick="checkAnswer('q1','landscape')">Check</button>
+
+</div>
+
+<!-- MARGINS DEEP -->
+<div class="glass card">
+<h2>📏 Margins (Professional Perspective)</h2>
+
+<p>
+Margins define printable area. Printers cannot print to the very edge.
+</p>
+
+<svg width="600" height="280">
+<rect x="80" y="40" width="400" height="200" fill="white"/>
+<rect x="140" y="80" width="280" height="120" fill="#ff4da6"/>
+</svg>
+
+<p>
+Outer white area = margins  
+Inner colored area = content zone  
+</p>
+
+<p>
+👉 If margins are wrong:
+</p>
+<ul>
+<li>Text overlaps edges</li>
+<li>Content looks unprofessional</li>
+</ul>
+
+</div>
+
+<!-- UI SIMULATION -->
+<div class="glass card">
+<h2>🖥️ Setting Margins (Exact Procedure)</h2>
+
+<svg width="900" height="320">
+
+<!-- Ribbon -->
+<rect x="0" y="0" width="900" height="90" fill="#f3f3f3"/>
+
+<!-- Margins -->
+<rect x="200" y="25" width="120" height="40" fill="#fff" stroke="#ccc"/>
+<text x="215" y="50" fill="black">Margins</text>
+
+<!-- Dropdown -->
+<rect x="200" y="70" width="200" height="120" fill="#fff" stroke="#ccc"/>
+<text x="210" y="100" fill="black">Normal</text>
+<text x="210" y="130" fill="black">Narrow</text>
+<text x="210" y="160" fill="black">Custom Margins...</text>
+
+<!-- Arrow -->
+<line x1="300" y1="190" x2="300" y2="260" stroke="red" stroke-width="2"/>
+<text x="220" y="280" fill="white">Click Custom Margins</text>
+
+<!-- Page -->
+<rect x="500" y="140" width="260" height="150" fill="white"/>
+<rect x="540" y="180" width="180" height="80" fill="#ff4da6"/>
+
+</svg>
+
+<p>
+👉 Always use <b>Custom Margins</b> in exams.
+</p>
+
+</div>
+
+<!-- INTERACTIVE 2 -->
+<div class="glass card">
+<h2>🧪 Concept Check</h2>
+
+<p>Which option allows exact margin values?</p>
+
+<select id="q2">
+<option value="">Choose</option>
+<option value="normal">Normal</option>
+<option value="custom">Custom Margins</option>
+<option value="narrow">Narrow</option>
+</select>
+
+<button onclick="checkAnswer('q2','custom')">Check</button>
+
+</div>
+
+<!-- FILE TYPES -->
+<div class="glass card">
+<h2>📁 File Formats (Real Use)</h2>
+
+<p>
+Choosing wrong format can make file unusable.
+</p>
+
+<ul>
+<li>.docx → editable</li>
+<li>.pdf → final output</li>
+</ul>
+
+<p>
+👉 Rule:
+</p>
+<ul>
+<li>"Save" → docx</li>
+<li>"Export" → PDF</li>
+</ul>
+
+</div>
+
+<!-- MASSIVE EXAM SECTION -->
+<div class="glass card">
+<h2>🎓 Exam Practice (Multiple Levels)</h2>
+
+<h3>Level 1 (Basic)</h3>
+<ul>
+<li>Set orientation to portrait</li>
+<li>Set margins to 1 cm</li>
+</ul>
+
+<h3>Level 2 (Intermediate)</h3>
+<ul>
+<li>Change to landscape</li>
+<li>Apply 2 cm margins</li>
+<li>Save file correctly</li>
+</ul>
+
+<h3>Level 3 (Advanced)</h3>
+<ul>
+<li>Follow multi-step instructions</li>
+<li>Check output visually</li>
+<li>Correct mistakes</li>
+</ul>
+
+<h3>Level 4 (Exam Simulation)</h3>
+<p>
+Create a document:
+</p>
+<ul>
+<li>A4 size</li>
+<li>Landscape</li>
+<li>Margins 2 cm</li>
+<li>Save as Report.docx</li>
+<li>Export PDF</li>
+</ul>
+
+<p><b>Total Marks: 6</b></p>
+
+</div>
+
+<!-- ERROR ANALYSIS -->
+<div class="glass card">
+<h2>⚠️ Error Analysis (Important)</h2>
+
+<ul>
+<li>Wrong orientation → table cut off</li>
+<li>Margins incorrect → layout mismatch</li>
+<li>Wrong file format → lost marks</li>
+</ul>
+
+<p>
+👉 Students lose marks here most often.
+</p>
+
+</div>
+
+<!-- NAV -->
+<div class="glass card">
+<h2>🎓 Exam Practice (Complete Assessment)</h2>
+
+<!-- SECTION A -->
+<h3>🧠 Section A: Quick Check (MCQs)</h3>
+
+<p>1. Which orientation is best for wide tables?</p>
+<select id="mcq1">
+<option value="">Choose</option>
+<option value="portrait">Portrait</option>
+<option value="landscape">Landscape</option>
+</select>
+<button onclick="checkAnswer('mcq1','landscape')">Check</button>
+
+<p>2. Margins define:</p>
+<select id="mcq2">
+<option value="">Choose</option>
+<option value="space">Space around text</option>
+<option value="font">Font size</option>
+</select>
+<button onclick="checkAnswer('mcq2','space')">Check</button>
+
+<p>3. Which option allows exact margin values?</p>
+<select id="mcq3">
+<option value="">Choose</option>
+<option value="normal">Normal</option>
+<option value="custom">Custom Margins</option>
+</select>
+<button onclick="checkAnswer('mcq3','custom')">Check</button>
+
+<p>4. Which format is used for final output?</p>
+<select id="mcq4">
+<option value="">Choose</option>
+<option value="docx">.docx</option>
+<option value="pdf">.pdf</option>
+</select>
+<button onclick="checkAnswer('mcq4','pdf')">Check</button>
+
+<p>5. Text is cut off when printing. Likely cause?</p>
+<select id="mcq5">
+<option value="">Choose</option>
+<option value="margins">Incorrect margins</option>
+<option value="font">Wrong font</option>
+</select>
+<button onclick="checkAnswer('mcq5','margins')">Check</button>
+
+<hr>
+
+<!-- SECTION B -->
+<h3>🧪 Section B: Command Tasks</h3>
+
+<ul>
+<li>Set page orientation to landscape</li>
+<li>Set all margins to 2 cm</li>
+<li>Save as Report.docx</li>
+<li>Export as PDF</li>
+</ul>
+
+<p>👉 Perform these steps in your word processor.</p>
+
+<hr>
+
+<!-- SECTION C -->
+<h3>🧠 Section C: Scenario-Based Questions</h3>
+
+<p><b>1.</b> A timetable does not fit the page. What should be changed?</p>
+<p>👉 Answer: Change orientation to landscape.</p>
+
+<p><b>2.</b> A document looks crowded. What is likely wrong?</p>
+<p>👉 Answer: Margins are too small.</p>
+
+<p><b>3.</b> File cannot be opened on another system. Why?</p>
+<p>👉 Answer: Incorrect file format.</p>
+
+<hr>
+
+<!-- SECTION D -->
+<h3>⚠️ Section D: Error Detection</h3>
+
+<ul>
+<li>Portrait used for wide table → ❌ Wrong orientation</li>
+<li>Margins set to 0.2 cm → ❌ Too small</li>
+<li>Saved only as .docx when PDF required → ❌ Wrong format</li>
+</ul>
+
+<hr>
+
+<!-- SECTION E -->
+<h3>🧾 Section E: Full Exam Task</h3>
+
+<p>Create a document with:</p>
+
+<ul>
+<li>A4 size</li>
+<li>Landscape orientation</li>
+<li>Margins: 2 cm</li>
+<li>Save as SchoolReport.docx</li>
+<li>Export as PDF</li>
+</ul>
+
+<p><b>Marks Allocation:</b></p>
+<ul>
+<li>Orientation (1)</li>
+<li>Margins (2)</li>
+<li>File format (2)</li>
+<li>Accuracy (1)</li>
+</ul>
+
+</div>
+<div class="nav-bottom">
+<a class="nav-btn" href="index.html">⬅ Home</a>
+<a class="nav-btn" href="topic2.html">Next ➡</a>
+</div>
+
+</div>
+
+</body>
+</html>

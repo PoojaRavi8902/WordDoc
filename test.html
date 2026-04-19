@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IGCSE ICT Mock Exam</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<style>
+body {font-family: Arial; background:#0d0d0d; color:white; padding:20px;}
+.card {margin:25px 0; padding:20px; border:1px solid #444; border-radius:10px;}
+h2 {color:#ff4da6;}
+input, select, textarea {
+    width:100%; padding:8px; margin:8px 0;
+    border-radius:5px; border:none;
+}
+button {
+    padding:12px 20px; font-size:16px;
+    background:#ff4da6; color:white; border:none;
+    border-radius:8px; cursor:pointer;
+}
+#timer {font-size:20px; color:#00ffcc;}
+</style>
+</head>
+
+<body>
+
+<h1>📝 IGCSE ICT Mock Exam (50 Marks)</h1>
+<p id="timer">Time Left: 45:00</p>
+
+<!-- ================= SECTION A ================= -->
+<div class="card">
+<h2>Section A: Multiple Choice (10 Marks)</h2>
+
+<p>1. Formatting changes the ______ of text.</p>
+<select id="q1"><option value="">Choose</option><option value="1">Appearance</option><option value="0">Content</option></select>
+
+<p>2. Mail merge combines:</p>
+<select id="q2"><option value="">Choose</option><option value="1">Main document and data source</option><option value="0">Text and image</option></select>
+
+<p>3. Columns are used to:</p>
+<select id="q3"><option value="">Choose</option><option value="1">Divide text vertically</option><option value="0">Align text</option></select>
+
+<p>4. Margins control:</p>
+<select id="q4"><option value="">Choose</option><option value="1">Space around page</option><option value="0">Font size</option></select>
+
+<p>5. Tables are used to:</p>
+<select id="q5"><option value="">Choose</option><option value="1">Organize data</option><option value="0">Decorate text</option></select>
+
+<p>6. Spell check detects:</p>
+<select id="q6"><option value="">Choose</option><option value="1">Spelling errors</option><option value="0">Layout errors</option></select>
+
+<p>7. Text wrapping controls:</p>
+<select id="q7"><option value="">Choose</option><option value="1">Text flow around images</option><option value="0">Image size</option></select>
+
+<p>8. Styles are used for:</p>
+<select id="q8"><option value="">Choose</option><option value="1">Consistency</option><option value="0">Editing</option></select>
+
+<p>9. PDF is used for:</p>
+<select id="q9"><option value="">Choose</option><option value="1">Final output</option><option value="0">Editing</option></select>
+
+<p>10. Section break is used to:</p>
+<select id="q10"><option value="">Choose</option><option value="1">Change layout</option><option value="0">Keep layout same</option></select>
+
+</div>
+
+<!-- ================= SECTION B ================= -->
+<div class="card">
+<h2>Section B: Fill in the Blanks (10 Marks)</h2>
+
+<p>11. A table consists of rows and ______.</p><input id="q11">
+
+<p>12. Spell check detects ______ errors.</p><input id="q12">
+
+<p>13. ______ merge creates multiple documents.</p><input id="q13">
+
+<p>14. ______ control page spacing.</p><input id="q14">
+
+<p>15. ______ formatting changes appearance.</p><input id="q15">
+
+<p>16. ______ are used for consistency.</p><input id="q16">
+
+<p>17. ______ break separates sections.</p><input id="q17">
+
+<p>18. ______ allows text around images.</p><input id="q18">
+
+<p>19. ______ is used for final output.</p><input id="q19">
+
+<p>20. ______ organize structured data.</p><input id="q20">
+
+</div>
+
+<!-- ================= SECTION C ================= -->
+<div class="card">
+<h2>Section C: Match the Following (10 Marks)</h2>
+
+<p>21. Columns →</p><select id="q21"><option value="">Choose</option><option value="1">Divide text</option></select>
+
+<p>22. Merge →</p><select id="q22"><option value="">Choose</option><option value="1">Combine cells</option></select>
+
+<p>23. Wrap Text →</p><select id="q23"><option value="">Choose</option><option value="1">Text flow</option></select>
+
+<p>24. Style →</p><select id="q24"><option value="">Choose</option><option value="1">Consistency</option></select>
+
+<p>25. Table →</p><select id="q25"><option value="">Choose</option><option value="1">Structure</option></select>
+
+<p>26. Spell Check →</p><select id="q26"><option value="">Choose</option><option value="1">Error detection</option></select>
+
+<p>27. PDF →</p><select id="q27"><option value="">Choose</option><option value="1">Output</option></select>
+
+<p>28. Margin →</p><select id="q28"><option value="">Choose</option><option value="1">Spacing</option></select>
+
+<p>29. Alignment →</p><select id="q29"><option value="">Choose</option><option value="1">Positioning</option></select>
+
+<p>30. Mail Merge →</p><select id="q30"><option value="">Choose</option><option value="1">Multiple documents</option></select>
+
+</div>
+
+<!-- ================= SECTION D ================= -->
+<div class="card">
+<h2>Section D: Short Answers (10 Marks)</h2>
+
+<p>31. What is formatting?</p><input id="q31">
+
+<p>32. What is a table?</p><input id="q32">
+
+<p>33. What is mail merge?</p><input id="q33">
+
+<p>34. What is text wrapping?</p><input id="q34">
+
+<p>35. What is a margin?</p><input id="q35">
+
+</div>
+
+<!-- ================= SECTION E ================= -->
+<div class="card">
+<h2>Section E: Long Answer (10 Marks)</h2>
+
+<p>36. Explain how to create a well-formatted document including layout, tables, images and final output.</p>
+<textarea id="q36" rows="5"></textarea>
+
+</div>
+
+<button onclick="submitTest()">SUBMIT TEST</button>
+
+<p id="result"></p>
+
+<script>
+let time = 2700;
+let warned = false;
+
+// TIMER
+let timer = setInterval(()=>{
+    time--;
+    let m = Math.floor(time/60);
+    let s = time%60;
+    document.getElementById("timer").innerText =
+    `Time Left: ${m}:${s<10?'0'+s:s}`;
+
+    if(time<=0){
+        clearInterval(timer);
+        submitTest();
+    }
+},1000);
+
+// NAVIGATION CONTROL
+window.onbeforeunload = function(){
+    if(!warned){
+        warned = true;
+        return "Warning: Leaving will end your test!";
+    }
+};
+
+// SUBMIT
+function submitTest(){
+
+    clearInterval(timer);
+    window.onbeforeunload = null;
+
+    let score = 0;
+
+    // MCQ
+    for(let i=1;i<=10;i++){
+        score += Number(document.getElementById("q"+i).value||0);
+    }
+
+    // Fill
+    if(q11.value.toLowerCase()=="columns") score++;
+    if(q12.value.toLowerCase()=="spelling") score++;
+    if(q13.value.toLowerCase().includes("mail")) score++;
+    if(q14.value.toLowerCase().includes("margin")) score++;
+    if(q15.value.toLowerCase().includes("character")) score++;
+    if(q16.value.toLowerCase().includes("style")) score++;
+    if(q17.value.toLowerCase().includes("section")) score++;
+    if(q18.value.toLowerCase().includes("wrap")) score++;
+    if(q19.value.toLowerCase()=="pdf") score++;
+    if(q20.value.toLowerCase().includes("table")) score++;
+
+    // Match
+    for(let i=21;i<=30;i++){
+        score += Number(document.getElementById("q"+i).value||0);
+    }
+
+    // Short answers
+    if(q31.value.toLowerCase().includes("appearance")) score+=2;
+    if(q32.value.toLowerCase().includes("data")) score+=2;
+    if(q33.value.toLowerCase().includes("multiple")) score+=2;
+    if(q34.value.toLowerCase().includes("text")) score+=2;
+    if(q35.value.toLowerCase().includes("space")) score+=2;
+
+    document.getElementById("result").innerText =
+    "Final Score: "+score+"/50 (Long answer to be graded manually)";
+
+    generatePDF(score);
+}
+
+// PDF
+function generatePDF(score){
+    const { jsPDF } = window.jspdf;
+    let doc = new jsPDF();
+
+    doc.text("IGCSE ICT Mock Exam Result",10,10);
+    doc.text("Score: "+score+"/50",10,20);
+
+    doc.save("Result.pdf");
+}
+</script>
+
+</body>
+</html>
